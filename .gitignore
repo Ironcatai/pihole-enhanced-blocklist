@@ -1,0 +1,25 @@
+# Private network analysis
+analysis/
+analyze_overlap.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local source files
+upstream-original.list
+output/upstream-original.txt
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db

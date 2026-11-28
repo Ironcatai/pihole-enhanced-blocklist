@@ -1,0 +1,30 @@
+{
+  "converter_version": "1.1.0",
+  "updated": "2026-11-28T05:48:28.305395+00:00",
+  "source": "upstream-original.list",
+  "source_sha256": "1a4e725ea8c63f7b455f1b98d5e412f641f0d290f20dea5db23a0bcb1fc888c4",
+  "source_lines": 800,
+  "active_lines": 551,
+  "source_rule_types": {
+    "DOMAIN-SUFFIX": 294,
+    "DOMAIN": 223,
+    "DOMAIN-KEYWORD": 34
+  },
+  "exact_domains": 214,
+  "suffix_domains": 240,
+  "total_rules": 454,
+  "duplicate_rules": 22,
+  "redundant_rules": 21,
+  "review_required": 19,
+  "keyword_rules": 34,
+  "manual_exclusions": 0,
+  "invalid_rules": 1,
+  "non_reject": 0,
+  "previous_rules": 0,
+  "added_rules": 454,
+  "removed_rules": 0,
+  "change_ratio": null,
+  "dry_run": false,
+  "validation": "passed",
+  "errors": []
+}
