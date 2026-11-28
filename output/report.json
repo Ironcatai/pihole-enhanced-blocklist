@@ -1,7 +1,7 @@
 {
   "converter_version": "1.1.0",
-  "updated": "2026-11-28T05:48:28.305395+00:00",
-  "source": "upstream-original.list",
+  "updated": "2026-11-28T07:07:02.459013+00:00",
+  "source": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list",
   "source_sha256": "1a4e725ea8c63f7b455f1b98d5e412f641f0d290f20dea5db23a0bcb1fc888c4",
   "source_lines": 800,
   "active_lines": 551,
@@ -20,10 +20,10 @@
   "manual_exclusions": 0,
   "invalid_rules": 1,
   "non_reject": 0,
-  "previous_rules": 0,
-  "added_rules": 454,
+  "previous_rules": 454,
+  "added_rules": 0,
   "removed_rules": 0,
-  "change_ratio": null,
+  "change_ratio": 0.0,
   "dry_run": false,
   "validation": "passed",
   "errors": []
